@@ -24,7 +24,6 @@ private slots:
 
 private:
     Ui::MainWindow *ui;
-
     int counter = 0;
 };
 
